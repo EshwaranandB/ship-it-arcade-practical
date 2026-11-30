@@ -4,8 +4,8 @@ A tiny pixel-art flight game set over Idea City. Collect bright ideas, dodge the
 
 ## Play online
 
-- **Game:** [Open the arcade](https://ship-it-arcade-practical-nwb0vs9aj.vercel.app/)
-- **Score API:** [View API details](https://ship-it-arcade-practical-nwb0vs9aj.vercel.app/api/score)
+- **Game:** [Open the arcade](https://ship-it-arcade-practical.vercel.app/)
+- **Score API:** [View API details](https://ship-it-arcade-practical.vercel.app/api/score)
 
 ## How to play
 
